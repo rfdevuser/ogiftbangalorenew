@@ -159,7 +159,7 @@ const Admissions = () =>
   };
 
   const courseTypes = ['Online', 'Offline'];
-  const courses = ['Six Months Diploma in Fashion Designing', ' One Year Advance Diploma in Fashion Designing', 
+  const courses = ['FASHUP - Free 10 Days Course','Six Months Diploma in Fashion Designing', ' One Year Advance Diploma in Fashion Designing', 
     'One Month Mastery Course','Three Months Capsule Course',
     // 'Vocational Course in Garment making & Tailoring', 
     // 'Vocational Embroidery & Craft Course', 

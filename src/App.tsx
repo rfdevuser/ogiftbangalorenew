@@ -66,6 +66,9 @@ import Verify from "./pages/Verify";
 import Reputation from "./pages/Reputation";
 import StyleDNA from "./pages/StyleDNA";
 import TrendForecasting from "./pages/TrendForecasting";
+import Blogs from "./pages/Blogs";
+import BlogPost from "./pages/BlogPost";
+import KairaleeCoupon from "./pages/KairaleeCoupon";
 
 const queryClient = new QueryClient();
 
@@ -156,6 +159,10 @@ const App = () => {
           <Route path="/interactive-training" element={<InteractiveTraining />} />
           <Route path="/style-dna" element={<StyleDNA />} />
           <Route path="/trend-forecasting" element={<TrendForecasting />} />
+          
+          <Route path="/blogs" element={<Blogs />} />
+          <Route path="/blogs/:slug" element={<BlogPost />} />
+          <Route path="/kairalee-coupon" element={<KairaleeCoupon />} />
 
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

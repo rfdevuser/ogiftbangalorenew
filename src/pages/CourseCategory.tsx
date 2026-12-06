@@ -19,11 +19,92 @@ const CourseCategory = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>{category ? `${category.name} Courses Bangalore 2026 | OGIFT` : 'Fashion Courses Bangalore 2026 | OGIFT'}</title>
-        <meta name="description" content={category ? `Explore ${category.name} courses at OGIFT Bangalore — Bangalore's best fashion institute (4.9★). 100% placement support. Admissions 2026 open!` : 'Explore fashion design courses at OGIFT Bangalore — best fashion institute (4.9★). 100% placement. Admissions 2026 open!'} />
-        <meta name="keywords" content={`${category ? category.name + ' course bangalore, ' : ''}fashion design courses bangalore 2026, best fashion institute bangalore, OGIFT, Onati Global, fashion admissions 2026`} />
-        <meta name="robots" content="index, follow" />
+        <title>{category ? `${category.title} Courses Bangalore 2026 | OGIFT` : 'Fashion Courses Bangalore 2026 | OGIFT'}</title>
+        <meta name="description" content={category ? `Explore ${category.title} courses at OGIFT Bangalore — Bangalore's best fashion institute (4.9★). 100% placement support. Admissions 2026 open!` : 'Explore fashion design courses at OGIFT Bangalore — best fashion institute (4.9★). 100% placement. Admissions 2026 open!'} />
+        <meta name="keywords" content={`${category ? category.title + ' course bangalore, ' : ''}fashion design courses bangalore 2026, best fashion institute bangalore, OGIFT, Onati Global, fashion admissions 2026`} />
+        <meta name="robots" content="index, follow" /> 
       </Helmet>
+      <Helmet>
+  <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Onati Global Institute of Fashion Technology",
+      "url": "https://www.ogiftbangalore.com/courses/category",
+      "telephone": "+91 90369 28799",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 95/2 Jesu Krupa Complex,1st Floor, Above Canara Bank, Old Airport Road",
+        "addressLocality": "Bangalore",
+        "postalCode": "560017",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 12.9588122, "longitude": 77.6593489 },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61554382067768",
+        "https://www.instagram.com/ogiftbangalore"
+      ]
+    })}
+    </script>
+      <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://www.ogiftbangalore.com/courses/category/home-maker#webpage",
+      "url": "https://www.ogiftbangalore.com/courses/category/home-maker",
+      "name": "Fashion Design Courses for Homemakers",
+      "description": "Explore fashion design and skill development courses for homemakers at Onati Global Institute of Fashion Technology, Bangalore.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.ogiftbangalore.com/#website",
+        "url": "https://www.ogiftbangalore.com/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://www.ogiftbangalore.com/#organization",
+        "name": "Onati Global Institute of Fashion Technology",
+        "url": "https://www.ogiftbangalore.com/"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ogiftbangalore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Courses", "item": "https://www.ogiftbangalore.com/courses" },
+          { "@type": "ListItem", "position": 3, "name": "Home Maker", "item": "https://www.ogiftbangalore.com/courses/category/home-maker" }
+        ]
+      }
+    })}
+  </script>
+    <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.ogiftbangalore.com/courses/category/#webpage",
+      "url": "https://www.ogiftbangalore.com/courses/category",
+      "name": "Best Fashion Design Institute in Bangalore | OGIFT",
+      "description": "Explore Onati Global Institute of Fashion Technology (OGIFT), a fashion design institute in Bangalore offering professional fashion design, garment technology and styling courses.",
+      "isPartOf": { "@id": "https://www.ogiftbangalore.com/#website" },
+      "about": { "@id": "https://www.ogiftbangalore.com/#organization" },
+      "inLanguage": "en-IN"
+    })}
+  </script>
+
+    <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://www.ogiftbangalore.com/courses#webpage",
+      "url": "https://www.ogiftbangalore.com/courses",
+      "name": "Fashion Design Courses in Bangalore | OGIFT",
+      "description": "Explore fashion design, garment technology, fashion styling, diploma and professional skill development courses offered by Onati Global Institute of Fashion Technology in Bangalore.",
+      "isPartOf": { "@id": "https://www.ogiftbangalore.com/#website" },
+      "about": { "@id": "https://www.ogiftbangalore.com/#organization" },
+      "inLanguage": "en-IN"
+    })}
+  </script>
+
+</Helmet>
+
       {/* Hero Section */}
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div 

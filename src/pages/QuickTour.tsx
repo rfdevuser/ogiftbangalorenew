@@ -319,6 +319,43 @@ export default function QuickTour() {
           {JSON.stringify(videoStructuredData)}
         </script>
       </Helmet>
+<Helmet>
+  <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Onati Global Institute of Fashion Technology",
+      "url": "https://www.ogiftbangalore.com/quicktour",
+      "telephone": "+91 90369 28799",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 95/2 Jesu Krupa Complex,1st Floor, Above Canara Bank, Old Airport Road",
+        "addressLocality": "Bangalore",
+        "postalCode": "560017",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 12.9588122, "longitude": 77.6593489 },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61554382067768",
+        "https://www.instagram.com/ogiftbangalore"
+      ]
+    })}
+  </script>
+    <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.ogiftbangalore.com/quicktour#webpage",
+      "url": "https://www.ogiftbangalore.com/quicktour",
+      "name": "Explore OGIFT | Quick Tour of Fashion Institute",
+      "description": "Take a quick tour of Onati Global Institute of Fashion Technology and explore its fashion design learning environment, training facilities and educational opportunities in Bangalore.",
+      "isPartOf": { "@id": "https://www.ogiftbangalore.com/#website" },
+      "about": { "@id": "https://www.ogiftbangalore.com/#organization" },
+      "inLanguage": "en-IN"
+    })}
+  </script>
+
+</Helmet>
 
       <div className="min-h-screen bg-background">
         <main className="container mx-auto px-4 py-8">

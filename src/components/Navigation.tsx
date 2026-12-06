@@ -14,7 +14,9 @@ const Navigation = () => {
     { to: '/about', label: 'About Us' },
     { to: '/placements', label: 'Placements' },
     { to: '/counsellor', label: 'Counsellor'},
-    { to: '/community', label: 'Designers Community'},
+    // { to: '/community', label: 'Designers Community'},
+    { to: '/blogs', label: 'Blogs' },
+
     { to: '/portfolio', label: 'Portfolio Builder'},
     { to: '/careers/work-from-home', label: 'Careers At OGIFT'},
     // { to: '/fabric-sim', label: 'Fabric Lab' },
@@ -26,7 +28,7 @@ const Navigation = () => {
   const onlineCourseLinks = [
     { to: '/quicktour', label: 'Quick Tour' },
     { to: '/courses/onlinecourse', label: 'About' },
-    { to: '/interactive-training', label: 'Interactive Training Teaser' },
+    // { to: '/interactive-training', label: 'Interactive Training Teaser' },
     { to: '/ai-avatar', label: 'Start Course' },
   ];
 
