@@ -320,6 +320,44 @@ export default function InteractiveTraining(): React.JSX.Element {
         <link rel="canonical" href="https://www.ogiftbangalore.com/interactive-training" />
         <meta name="robots" content="index, follow" />
       </Helmet>
+      <Helmet>
+  <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Onati Global Institute of Fashion Technology",
+      "url": "https://www.ogiftbangalore.com/interactive-training",
+      "telephone": "+91 90369 28799",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 95/2 Jesu Krupa Complex,1st Floor, Above Canara Bank, Old Airport Road",
+        "addressLocality": "Bangalore",
+        "postalCode": "560017",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 12.9588122, "longitude": 77.6593489 },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61554382067768",
+        "https://www.instagram.com/ogiftbangalore"
+      ]
+    })}
+  </script>
+    <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://www.ogiftbangalore.com/interactive-training#webpage",
+      "url": "https://www.ogiftbangalore.com/interactive-training",
+      "name": "Interactive Fashion Design Training | OGIFT Bangalore",
+      "description": "Discover interactive fashion design training at Onati Global Institute of Fashion Technology, with practical learning in fashion illustration, pattern making, product development and merchandising.",
+      "isPartOf": { "@id": "https://www.ogiftbangalore.com/#website" },
+      "about": { "@id": "https://www.ogiftbangalore.com/#organization" },
+      "inLanguage": "en-IN"
+    })}
+  </script>
+
+</Helmet>
+
       <main className="container mx-auto px-4 pt-20 pb-8">
         {/* Title bar */}
         <div className="flex items-center justify-between mb-4">

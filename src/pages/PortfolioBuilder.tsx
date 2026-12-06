@@ -6,6 +6,7 @@ import { Loader2, Sparkles, Palette, ArrowRight } from 'lucide-react';
 import UploadSection from '@/components/portfolio/UploadSection';
 import CritiqueCard from '@/components/portfolio/CritiqueCard';
 import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
 
 interface PortfolioItem {
   id: string;

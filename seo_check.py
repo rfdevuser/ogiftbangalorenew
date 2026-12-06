@@ -4,7 +4,7 @@ headers = {
     'User-Agent': 'CausalSEO/1.0 (structural SEO analysis; contact via site)',
     'Accept': 'text/html,application/xhtml+xml',
 }
-resp = requests.get('https://YOUR-PAGE-URL', headers=headers, timeout=10)
+resp = requests.get('https://www.ogiftbangalore.com/courses/pattern-making-basic', headers=headers, timeout=10)
 print('Content-Type:', resp.headers.get('content-type',''))
 if '__NEXT_DATA__' in resp.text: print('Next.js detected')
 elif 'data-reactroot' in resp.text: print('React detected')

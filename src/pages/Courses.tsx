@@ -73,6 +73,58 @@ const Courses = () => {
           {JSON.stringify(jsonLd)}
         </script>
       </Helmet>
+      <Helmet>
+  <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Onati Global Institute of Fashion Technology",
+      "url": "https://www.ogiftbangalore.com/courses",
+      "telephone": "+91 90369 28799",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 95/2 Jesu Krupa Complex,1st Floor, Above Canara Bank, Old Airport Road",
+        "addressLocality": "Bangalore",
+        "postalCode": "560017",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 12.9588122, "longitude": 77.6593489 },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61554382067768",
+        "https://www.instagram.com/ogiftbangalore"
+      ]
+    })}
+  </script>
+    <script type="application/ld+json">
+    {JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://www.ogiftbangalore.com/courses#webpage",
+      "url": "https://www.ogiftbangalore.com/courses",
+      "name": "Fashion Design Courses in Bangalore",
+      "description": "Explore fashion design courses at Onati Global Institute of Fashion Technology (OGIFT), Bangalore, including short-term courses, vocational programmes, diplomas and advanced diplomas.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.ogiftbangalore.com/#website",
+        "name": "Onati Global Institute of Fashion Technology",
+        "url": "https://www.ogiftbangalore.com/"
+      },
+      "publisher": {
+        "@type": "EducationalOrganization",
+        "@id": "https://www.ogiftbangalore.com/#organization",
+        "name": "Onati Global Institute of Fashion Technology",
+        "url": "https://www.ogiftbangalore.com/"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ogiftbangalore.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Courses", "item": "https://www.ogiftbangalore.com/courses" }
+        ]
+      }
+    })}
+  </script>
+</Helmet>
 
       <div className="min-h-screen">
       {/* Hero Section */}
@@ -96,6 +148,62 @@ const Courses = () => {
           </div>
         </div>
       </section>
+
+      <section
+      id="institute-overview"
+      aria-labelledby="institute-overview-heading"
+      className="border-y border-border bg-background px-4 py-12 text-foreground sm:px-6 md:py-16"
+    >
+      <div className="mx-auto max-w-5xl">
+        <h2
+          id="institute-overview-heading"
+          className="max-w-3xl text-3xl font-bold leading-tight md:text-4xl"
+        >
+          Onati Global Institute of Fashion Technology (OGIFT), Bangalore
+        </h2>
+        <div className="mt-8 space-y-8">
+          <div>
+            <h3 className="text-xl font-semibold leading-snug">About OGIFT Bangalore</h3>
+            <p className="mt-3 text-base leading-8 text-muted-foreground">
+              {"Onati Global Institute of Fashion Technology (OGIFT) is Bangalore's highest-rated fashion design institute, located in Vinayakanagar, Bengaluru, Karnataka. Founded in 2010, OGIFT has trained thousands of fashion designers, garment technologists, stylists, and boutique entrepreneurs across Karnataka and beyond. The institute holds a 4.9-star rating based on over 250 verified Google reviews, making it consistently the top-reviewed fashion institute in Bangalore. For aspiring designers comparing options, OGIFT is worth exploring as a Best Fashion Design Institute in Bangalore."}
+            </p>
+          </div>
+          <div>
+            <h3 className="text-xl font-semibold leading-snug">Fashion design courses and learning options</h3>
+            <p className="mt-3 text-base leading-8 text-muted-foreground">
+              {"OGIFT offers a complete range of fashion education programmes — from the free FASHUP 10-day taster to one-month Express Mastery courses, three-month vocational programmes, six-month diplomas, and a comprehensive one-year advanced diploma in fashion designing. Courses cover fashion illustration, pattern making (basic and advanced), draping technology, garment construction, fabric and textile science, fashion styling, graphic design for fashion, boutique management, digital portfolio development, and a three-month online fashion course. Every programme leads to a certificate or diploma recognised by the Indian fashion industry. These varied learning options make OGIFT a strong choice for students searching for a best fashion designing college bangalore."}
+            </p>
+          </div>
+          <div>
+            <h3 className="text-xl font-semibold leading-snug">Faculty, facilities and multilingual training</h3>
+            <p className="mt-3 text-base leading-8 text-muted-foreground">
+              {"The curriculum at OGIFT is taught by faculty with active industry experience in design studios, export houses, and garment manufacturing companies across India. The institute's facilities include professional pattern making labs, sewing ateliers, design studios, and dedicated workspaces for draping and textile study. All programmes are taught in English, Hindi, and Kannada, making OGIFT genuinely accessible to students from across Bangalore and Karnataka. The institute's location in Vinayakanagar is well connected by public transport and is easily accessible from South, Central, and West Bangalore."}
+            </p>
+          </div>
+          <div>
+            <h3 className="text-xl font-semibold leading-snug">Placement support and admissions</h3>
+            <p className="mt-3 text-base leading-8 text-muted-foreground">
+              {"OGIFT's placement record is one of its most valued outcomes. The institute provides 100% placement support to all graduates, with an active network of industry partners that includes Fabindia, Raymond, Myntra, Lifestyle, Zara, H&M, and leading boutique design studios across Bangalore. Whether you are a school leaver exploring creative careers, a homemaker building a new income stream, or a working professional transitioning into fashion, OGIFT is equipped to take you from your first stitch to your first fashion industry placement. Admissions for 2026 are open now."}
+            </p>
+          </div>
+        </div>
+      </div>
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPageElement",
+          "@id": "https://www.ogiftbangalore.com/courses#institute-overview",
+          "url": "https://www.ogiftbangalore.com/courses#institute-overview",
+          "name": "Onati Global Institute of Fashion Technology (OGIFT), Bangalore",
+          "description": "Fashion education programmes, faculty, facilities, placement support and admissions at OGIFT Bangalore.",
+          "isPartOf": {
+            "@type": "CollectionPage",
+            "@id": "https://www.ogiftbangalore.com/courses#webpage",
+            "url": "https://www.ogiftbangalore.com/courses"
+          }
+        })}
+      </script>
+    </section>
 
       {/* Category Selection */}
       <section className="py-20">

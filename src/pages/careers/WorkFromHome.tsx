@@ -11,6 +11,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { toast } from '@/hooks/use-toast';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { terms } from './WfhTerms';
+import { Link } from 'react-router-dom';
 
 const WHATSAPP_NUMBER = '919886337682';
 const WHATSAPP_MESSAGE = 'Hi! I\'m interested in the Work From Home opportunity at Onati Global Institute. Please share more details.';
